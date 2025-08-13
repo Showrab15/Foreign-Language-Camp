@@ -37,3 +37,47 @@ With a focus on **user experience, security, and responsiveness**, the platform 
 ```bash
 git clone https://github.com/your-username/foreign-language-camp.git
 cd foreign-language-camp
+```
+
+2. **Install dependencies:**
+```bash
+npm install
+```
+
+3. **Add your Firebase configuration in an .env file:**
+```bash
+VITE_apiKey=your_api_key
+VITE_authDomain=your_auth_domain
+VITE_projectId=your_project_id
+VITE_storageBucket=your_storage_bucket
+VITE_messagingSenderId=your_messaging_sender_id
+VITE_appId=your_app_id
+```
+
+4. **Start the development server:**
+```bash
+npm run dev
+```
+5. **Commit your changes:**
+```bash
+git commit -m "Describe your feature"
+git push origin branch-name
+```
+
+### Usage 📝
+- Browse Classes – Explore language courses and view instructor details.
+
+- Sign Up & Login – Create a secure account to access private content.
+
+- Dashboard Access – Manage classes, view enrollments, and update profile.
+
+- Theme Switch – Toggle between light and dark modes anytime.
+
+#### License 📄
+This project is licensed under the MIT License – see the LICENSE file for details.
+
+##### Contact ✉️
+Email: supto50showrab@gmail.com
+
+Portfolio: https://showrab-paul-portfolio.vercel.app/
+
